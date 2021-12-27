@@ -17,11 +17,11 @@
 | --- | --- | --- |
 | `//fill <pattern>` | Set all the block from the sellection to a pattern. | `//set` |
 
-* Parttern format:
-   * To specify one block, just use `//set grass`.
-   * It's possible to specify more blocks with `//set grass,grass_path`.
-   * It's also possible to change ratio of blocks with percentage `//set 90%grass,10%grass_path`.
-   * To clear area, use `//set air` since air is regular block.
+#### Parttern format:
+* To specify one block, just use `//set grass`.
+* It's possible to specify more blocks with `//set grass,grass_path`.
+* It's also possible to change ratio of blocks with percentage `//set 90%grass,10%grass_path`.
+* To clear area, use `//set air` since air is regular block.
 
 ### Outline command
 | Usage | Description | Aliases |
