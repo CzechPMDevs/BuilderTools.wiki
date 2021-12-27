@@ -17,7 +17,7 @@
 | --- | --- | --- |
 | `//fill <pattern>` | Set all the block from the sellection to a pattern. | `//set` |
 
-#### Parttern format:
+#### Parttern format
 * To specify one block, just use `//set grass`.
 * It's possible to specify more blocks with `//set grass,grass_path`.
 * It's also possible to change ratio of blocks with percentage `//set 90%grass,10%grass_path`.
@@ -28,14 +28,14 @@
 | --- | --- | --- |
 | `//outline <pattern>` | Cover every outer part of region with a pattern. | `//hset` |
 
-* Pattern format is exactly same as in Fill command
+* Pattern format is exactly same as in [Fill command](#parttern-format)
 
 ### Walls command
 | Usage | Description | Aliases |
 | --- | --- | --- |
 | `//walls <pattern>` | Build the walls around the outer edges of region. The walls' height are equal to the maximum height of the region selection. | None |
 
-* Pattern format is exactly same as in Fill command
+* Pattern format is exactly same as in [Fill command](#parttern-format)
 
 ### Center command
 | Usage | Description | Aliases |
